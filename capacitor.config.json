@@ -1,0 +1,6 @@
+{
+  "appId": "com.mohsin.villagemanagement",
+  "appName": "Village Management",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
